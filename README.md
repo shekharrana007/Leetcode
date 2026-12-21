@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/shekharrana007/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shekharrana007/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2032-largest-odd-number-in-string](https://github.com/shekharrana007/Leetcode/tree/master/2032-largest-odd-number-in-string) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/shekharrana007/Leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2079-delete-duplicate-folders-in-system](https://github.com/shekharrana007/Leetcode/tree/master/2079-delete-duplicate-folders-in-system) |
 | [2346-largest-3-same-digit-number-in-string](https://github.com/shekharrana007/Leetcode/tree/master/2346-largest-3-same-digit-number-in-string) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/shekharrana007/Leetcode/tree/master/3872-find-most-frequent-vowel-and-consonant) |
@@ -296,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/shekharrana007/Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0826-soup-servings](https://github.com/shekharrana007/Leetcode/tree/master/0826-soup-servings) |
 | [1411-number-of-ways-to-paint-n-3-grid](https://github.com/shekharrana007/Leetcode/tree/master/1411-number-of-ways-to-paint-n-3-grid) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/shekharrana007/Leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Simulation
 |  |
 | ------- |
