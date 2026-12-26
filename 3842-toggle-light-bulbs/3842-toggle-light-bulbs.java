@@ -1,5 +1,7 @@
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
+
+        //BOOLEAN METHOD
         // boolean[] ans=new boolean[101];
         // for(int i:bulbs){
         //     ans[i]=!ans[i];
@@ -12,16 +14,34 @@ class Solution {
         // }
         // return res;
 
-        Set<Integer>ans=new HashSet<>();
+        //HASHSET METHOD
+        // Set<Integer>ans=new HashSet<>();
+        // for(int i:bulbs){
+        //     if(ans.contains(i)){
+        //         ans.remove(i);
+        //     }else{
+        //         ans.add(i);
+        //     }
+        // }
+        // List<Integer>res=new ArrayList<>(ans);
+        // Collections.sort(res);
+        // return res;
+
+
+        //TREESET
+
+        TreeSet<Integer>ans=new TreeSet<>();
         for(int i:bulbs){
             if(ans.contains(i)){
                 ans.remove(i);
-            }else{
+            }
+            else{
                 ans.add(i);
             }
+
         }
-        List<Integer>res=new ArrayList<>(ans);
-        Collections.sort(res);
-        return res;
+        return new ArrayList<>(ans);
+
+
     }
 }
