@@ -30,17 +30,32 @@ class Solution {
 
         //TREESET
 
-        TreeSet<Integer>ans=new TreeSet<>();
-        for(int i:bulbs){
-            if(ans.contains(i)){
-                ans.remove(i);
-            }
-            else{
-                ans.add(i);
-            }
+        // TreeSet<Integer>ans=new TreeSet<>();
+        // for(int i:bulbs){
+        //     if(ans.contains(i)){
+        //         ans.remove(i);
+        //     }
+        //     else{
+        //         ans.add(i);
+        //     }
 
+        // }
+        // return new ArrayList<>(ans);
+
+        //HASHMAP
+
+        Map<Integer,Integer>ans=new HashMap<>();
+        for(int i:bulbs){
+            ans.put(i,ans.getOrDefault(i,0)+1);
         }
-        return new ArrayList<>(ans);
+        List<Integer>res=new ArrayList<>();
+        for(Map.Entry<Integer,Integer> i:ans.entrySet()){
+            if(i.getValue()%2==1){
+                res.add(i.getKey());
+            }
+        }
+        Collections.sort(res);
+        return res;
 
 
     }
